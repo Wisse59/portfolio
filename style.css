@@ -1,0 +1,62 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: rgb(210, 244, 225);
+    color: rgb(3, 79, 17);
+}
+
+nav {
+    padding: 0.5rem 0;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    justify-content: space-evenly;
+}
+
+#presentation {
+    display: flex;
+    justify-content: center;
+    margin-block-start: 5rem;
+    margin-block-end: 5rem;
+    position: relative;
+}
+#imgPresentation {
+    background: url('./images/wissemCircle.png') center / contain no-repeat;
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    top: -35px;
+}
+#txtPresentation {
+    width: 52rem;
+    padding: 2.5rem;
+    color: rgb(224, 232, 224);
+    background: rgb(1, 87, 1);
+    text-align: center;
+    border-radius: 5px;
+}
+
+.myElements {
+    display: flex;
+    margin: 0.5rem 0 0.5rem 0.5rem;
+}
+
+.element img {
+    width: 18rem;
+    margin: 0 5px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.5s ease;
+    &:hover {
+        width: 20rem;
+    }
+}
+
+footer {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 1rem 0;
+}
