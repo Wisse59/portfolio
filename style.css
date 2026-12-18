@@ -1,30 +1,81 @@
+@font-face {
+    font-family: Nunito;
+    src: url('./assets/fonts/Nunito.ttf');
+}
+@font-face {
+    font-family: 'DancingScript';
+    src: url(./assets/fonts/DancingScript.ttf);
+}
+
 * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
-    background-color: rgb(210, 244, 225);
-    color: rgb(3, 79, 17);
 }
 
-nav {
-    padding: 0.5rem 0;
+body {
+    background-color: rgb(210, 244, 225);
+    color: rgb(3, 79, 17);
+    font-family: "Nunito", sans-serif;
+}
+
+h1 {
+    text-align: center;
+    margin-block-start: 5rem;
+    margin-block-end: 6rem;
+    font-family: 'DancingScript', sans-serif;
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+h2 {
+    margin: 0 0 0 11px;
+}
+
+.barContainer {
+    display: flex;
+    justify-content: center;
+}
+.bar {
+    border: 1px solid gray;
+    width: 98.3%;
 }
 
 nav ul {
-    display: flex;
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    text-align: center;
+    align-items: center;
     list-style-type: none;
-    justify-content: space-evenly;
+    background: rgb(1, 87, 1);
+    li {
+        width: 100%;
+        cursor: pointer;
+        a {
+            display: block;
+            padding: 0.8rem 0;
+            text-decoration: none;
+            color: rgb(224, 232, 224);
+        }
+    }
+}
+
+nav ul li:hover {
+    background: rgb(60, 156, 55);
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 #presentation {
     display: flex;
     justify-content: center;
-    margin-block-start: 5rem;
     margin-block-end: 5rem;
     position: relative;
 }
 #imgPresentation {
-    background: url('./images/wissemCircle.png') center / contain no-repeat;
+    background: url('./assets/images/wissemCircle.png') center / contain no-repeat;
     position: absolute;
     width: 70px;
     height: 70px;
@@ -41,7 +92,14 @@ nav ul {
 
 .myElements {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0.5rem;
     margin: 0.5rem 0 0.5rem 0.5rem;
+}
+
+.element {
+    flex: 0 0 auto;
 }
 
 .element img {
@@ -55,8 +113,67 @@ nav ul {
     }
 }
 
+h3 {
+    text-align: center;
+    margin: 2rem 0 1rem 0;
+}
+
+#technologies ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#technologies ul li img {
+    width: 80px;
+    list-style-type: none;
+}
+
+#technologies ul li {
+    list-style-type: none;
+    margin-inline: 5px;
+}
+
 footer {
     display: flex;
     justify-content: space-evenly;
     padding: 1rem 0;
+    p {
+        cursor: pointer;
+        transition: 0.5s ease;
+        &:hover {
+            font-size: 1.05rem;
+        }
+    }
+}
+
+@media (max-width: 978px) {
+    #txtPresentation {
+        width: 85vw;
+    }
+    #txtPresentation {
+        padding: 2.5rem 1rem;
+    }
+}
+
+@media (max-width: 627px) {
+    #technologies ul {
+        gap: 10px;
+        flex-direction: column;
+        margin-bottom: 20px;
+        &:first-of-type {
+            margin-bottom: 30px;
+        }
+    }
+    footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+    h2 {
+        text-align: center;
+    }
+    .myElements {
+        justify-content: center;
+    }
 }
